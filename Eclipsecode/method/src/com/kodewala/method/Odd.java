@@ -14,6 +14,9 @@ public class Odd {
 		boolean a = true;
 		boolean b = false;
 		System.out.println(!(a||b));
+		System.out.println(a&b);
+		System.out.println(a||b);
+		System.out.println(!b);
 
 	}
 
